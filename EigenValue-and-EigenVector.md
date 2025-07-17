@@ -15,3 +15,6 @@ print("Eigenvectors:\n", eigenvectors)
 <img width="1848" height="444" alt="image" src="https://github.com/user-attachments/assets/8e44c723-eb16-4d95-b96b-3388403786e7" />
 <img width="1960" height="452" alt="image" src="https://github.com/user-attachments/assets/f3a78031-b2b6-4aff-a67a-3ce5f66420ab" />
 <img width="1886" height="952" alt="image" src="https://github.com/user-attachments/assets/25e86379-df89-4c0a-90fc-ceeb9cd886c0" />
+<img width="1884" height="496" alt="image" src="https://github.com/user-attachments/assets/d4c180a3-0eb4-4cdb-b6d3-de8a20bdf1c6" />
+<img width="1878" height="566" alt="image" src="https://github.com/user-attachments/assets/8c20b3bd-ad69-4c33-b18d-3fbf5a47671c" />
+<img width="1934" height="714" alt="image" src="https://github.com/user-attachments/assets/654009d4-ec9f-4fa6-907e-cd1f07ff67ad" />
