@@ -3,7 +3,8 @@
 <img width="2048" height="690" alt="image" src="https://github.com/user-attachments/assets/b5ad0f40-a51f-4643-9179-0a4ec91d3b74" />
 <img width="2016" height="800" alt="image" src="https://github.com/user-attachments/assets/d66e9080-bdb1-4f12-bf5f-964eb4745a50" />
 <img width="2022" height="226" alt="image" src="https://github.com/user-attachments/assets/76301c73-6d39-4fe5-8803-810b1ae511d3" />
-```python
+
+```bash
 import numpy as np
 A = np.array([[2, 1], [1, 2]])
 eigenvalues, eigenvectors = np.linalg.eig(A)
