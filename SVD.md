@@ -25,3 +25,101 @@ print(reconstructed)  # Outputs original A
 
 <img width="1866" height="748" alt="image" src="https://github.com/user-attachments/assets/2cbf48ef-aa33-4015-a6ed-6c5a5fce3751" />
 <img width="1962" height="342" alt="image" src="https://github.com/user-attachments/assets/155d4ca5-46b3-4977-8609-a26315a7e9a6" />
+
+<img width="1988" height="658" alt="image" src="https://github.com/user-attachments/assets/2084f4df-541e-4924-9930-5b7611f824a0" />
+<img width="1968" height="274" alt="image" src="https://github.com/user-attachments/assets/ac3a1a2d-b7f3-47f0-acf4-42aa915f740b" />
+
+
+```python
+import numpy as np
+
+# Create synthetic dataset
+users = ['User1', 'User2', 'User3', 'User4', 'User5']
+movies = ['Action1', 'Comedy1', 'Drama1', 'SciFi1']
+
+# Synthetic ratings matrix (5 users x 4 movies)
+# Rows: users, Columns: movies
+ratings = np.array([
+    [5, 4, 1, 2],  # User1 likes action and comedy
+    [4, 5, 2, 1],  # User2 likes action and comedy
+    [1, 2, 5, 4],  # User3 likes drama and scifi
+    [2, 1, 4, 5],  # User4 likes drama and scifi
+    [3, 3, 3, 3]   # User5 average
+])
+
+print("Ratings Matrix:")
+print(ratings)
+
+# Apply SVD
+U, S, Vt = np.linalg.svd(ratings, full_matrices=False)
+
+print("\nU (Left singular vectors):")
+print(U)
+print("\nS (Singular values):")
+print(S)
+print("\nVt (Right singular vectors transpose):")
+print(Vt)
+
+# Reconstruct the matrix
+reconstructed = np.dot(U, np.dot(np.diag(S), Vt))
+print("\nReconstructed Matrix:")
+print(np.round(reconstructed, decimals=1))
+```
+
+<img width="2012" height="930" alt="image" src="https://github.com/user-attachments/assets/e1e404e6-7810-4dcc-b25e-24702a33806a" />
+
+<img width="1944" height="482" alt="image" src="https://github.com/user-attachments/assets/31a1c3a0-e8df-43ce-ac21-11e7927269d8" />
+
+
+```text
+Ratings Matrix:
+[[5 4 1 2]
+ [4 5 2 1]
+ [1 2 5 4]
+ [2 1 4 5]
+ [3 3 3 3]]
+
+U (Left singular vectors):
+[[-4.47213595e-01  5.00000000e-01 -5.00000000e-01  2.48152433e-01]
+ [-4.47213595e-01  5.00000000e-01  5.00000000e-01  1.98509768e-01]
+ [-4.47213595e-01 -5.00000000e-01  5.00000000e-01  2.48152433e-01]
+ [-4.47213595e-01 -5.00000000e-01 -5.00000000e-01  1.98509768e-01]
+ [-4.47213595e-01 -1.11022302e-16  2.22044605e-16 -8.93324401e-01]]
+
+S (Singular values):
+[1.34164079e+01 6.00000000e+00 2.00000000e+00 3.80361933e-16]
+
+Vt (Right singular vectors transpose):
+[[-0.5 -0.5 -0.5 -0.5]
+ [ 0.5  0.5 -0.5 -0.5]
+ [-0.5  0.5  0.5 -0.5]
+ [ 0.5 -0.5  0.5 -0.5]]
+
+Reconstructed Matrix:
+[[5. 4. 1. 2.]
+ [4. 5. 2. 1.]
+ [1. 2. 5. 4.]
+ [2. 1. 4. 5.]
+ [3. 3. 3. 3.]]
+```
+
+<img width="1962" height="382" alt="image" src="https://github.com/user-attachments/assets/99c5de43-737d-41d2-b6ff-d245536b8e5a" />
+
+<img width="1930" height="662" alt="image" src="https://github.com/user-attachments/assets/19edd27a-8c72-49fb-8e3f-ab1a6d451c22" />
+
+<img width="1934" height="978" alt="image" src="https://github.com/user-attachments/assets/a0b5226d-1bce-4845-9c10-d546f8a25863" />
+
+
+```text
+[[-0.447  0.500 -0.500  0.248]
+ [-0.447  0.500  0.500  0.198]
+ [-0.447 -0.500  0.500  0.248]
+ [-0.447 -0.500 -0.500  0.198]
+ [-0.447  0.000  0.000 -0.893]]
+```
+
+<img width="1914" height="788" alt="image" src="https://github.com/user-attachments/assets/072685a7-cb58-456a-9918-ce820f5ec737" />
+<img width="2012" height="628" alt="image" src="https://github.com/user-attachments/assets/1a2c087c-8dcc-4286-9f07-16e2b5fd368d" />
+<img width="1974" height="660" alt="image" src="https://github.com/user-attachments/assets/a352528f-e15f-4c91-9c7a-84e0f08fec79" />
+<img width="2004" height="840" alt="image" src="https://github.com/user-attachments/assets/826e661a-2dfa-4baf-9cda-3b0996509f33" />
+<img width="1012" height="274" alt="image" src="https://github.com/user-attachments/assets/e3b2a3b0-b7f0-450a-9c08-48c15d3bb731" />
