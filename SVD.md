@@ -123,3 +123,12 @@ Reconstructed Matrix:
 <img width="1974" height="660" alt="image" src="https://github.com/user-attachments/assets/a352528f-e15f-4c91-9c7a-84e0f08fec79" />
 <img width="2004" height="840" alt="image" src="https://github.com/user-attachments/assets/826e661a-2dfa-4baf-9cda-3b0996509f33" />
 <img width="1012" height="274" alt="image" src="https://github.com/user-attachments/assets/e3b2a3b0-b7f0-450a-9c08-48c15d3bb731" />
+
+```text
+[[-6.0  3.0 -1.0  0.0]
+ [-6.0  3.0  1.0  0.0]
+ [-6.0 -3.0  1.0  0.0]
+ [-6.0 -3.0 -1.0  0.0]
+ [-6.0  0.0  0.0  0.0]]
+```
+<img width="2026" height="748" alt="image" src="https://github.com/user-attachments/assets/85c0e2fd-5ad6-4e96-80bf-6093fd8fbaef" />
