@@ -215,3 +215,12 @@ print(np.round(np.dot(U, np.diag(S)), 2))
 <img width="1576" height="316" alt="image" src="https://github.com/user-attachments/assets/369e5f78-063e-4581-9857-39654315a9e1" />
 
 ---
+
+<img width="2006" height="848" alt="image" src="https://github.com/user-attachments/assets/4f829b03-0e7d-4147-9102-44083f9e0b79" />
+
+<img width="2016" height="988" alt="image" src="https://github.com/user-attachments/assets/2a62a904-b84e-4f7e-b5c4-7c6f4b109e41" />
+
+<img width="2054" height="788" alt="image" src="https://github.com/user-attachments/assets/73ed59cf-5040-4aef-9516-1c5d4c3c964f" />
+
+---
+
