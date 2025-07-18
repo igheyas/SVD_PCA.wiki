@@ -144,3 +144,74 @@ Reconstructed Matrix:
 
 
 ---
+
+<img width="2124" height="618" alt="image" src="https://github.com/user-attachments/assets/c84e52a6-faa0-40c1-ad8f-50041e4228ed" />
+<img width="2010" height="760" alt="image" src="https://github.com/user-attachments/assets/eea1c152-0da7-49a8-85ed-8cfe1c76973b" />
+<img width="2002" height="612" alt="image" src="https://github.com/user-attachments/assets/3991e018-9704-4d2e-b1b5-c1d68b3bb035" />
+<img width="1996" height="808" alt="image" src="https://github.com/user-attachments/assets/f3dbeb8c-6c68-43b4-abf8-dff03f04ad08" />
+
+<img width="1920" height="876" alt="image" src="https://github.com/user-attachments/assets/1dd75404-b94d-440c-aa55-5eaa0d8848af" />
+
+<img width="1146" height="102" alt="image" src="https://github.com/user-attachments/assets/121b4c3d-9d24-426e-97a7-59562731de1f" />
+
+
+```python
+import numpy as np
+from sklearn.decomposition import TruncatedSVD
+
+# Toy ratings matrix (centered for PCA-like)
+ratings = np.array([[5,4,1,2],[4,5,2,1],[1,2,5,4],[2,1,4,5],[3,3,3,3]])
+centered = ratings - np.mean(ratings, axis=0)
+
+svd = TruncatedSVD(n_components=2)  # Reduce to 2 dims
+scores = svd.fit_transform(centered)  # This computes approx. U_k Σ_k
+
+print("PC Scores:\n", np.round(scores, 2))
+```
+
+Output (approximate):
+
+```text
+[[ 3.0  1.0]
+ [ 3.0 -1.0]
+ [-3.0  1.0]
+ [-3.0 -1.0]
+ [ 0.0  0.0]]
+```
+
+<img width="1948" height="352" alt="image" src="https://github.com/user-attachments/assets/335b8b95-26e0-40e4-aefb-cc98cebd6fe8" />
+
+---
+
+<img width="1946" height="778" alt="image" src="https://github.com/user-attachments/assets/f2ba41a0-0c2a-431e-852d-8309e658a48e" />
+<img width="1594" height="504" alt="image" src="https://github.com/user-attachments/assets/13f023c0-7710-4b68-a368-8ecec7ccac96" />
+
+<img width="1972" height="542" alt="image" src="https://github.com/user-attachments/assets/11811a6c-df28-47fa-b4a6-8ff589e42739" />
+
+<img width="1922" height="906" alt="image" src="https://github.com/user-attachments/assets/dccc4d82-2f8c-4ae6-8e46-dec9749321ea" />
+
+<img width="1524" height="228" alt="image" src="https://github.com/user-attachments/assets/3823ca47-4cae-4e83-8032-54f024fb8678" />
+
+```python
+import numpy as np
+
+# Centered ratings (mean-subtracted per column)
+centered = np.array([[ 2.,  1., -2., -1.],
+                     [ 1.,  2., -1., -2.],
+                     [-2., -1.,  2.,  1.],
+                     [-1., -2.,  1.,  2.],
+                     [ 0.,  0.,  0.,  0.]])
+
+U, S, Vt = np.linalg.svd(centered, full_matrices=False)
+
+print("Right singular vectors (V^T rows):")
+print(np.round(Vt, 2))
+print("\nSingular values (importance):", np.round(S, 2))
+print("\nU @ diag(S) [scores]:")
+print(np.round(np.dot(U, np.diag(S)), 2))
+```
+
+
+<img width="1576" height="316" alt="image" src="https://github.com/user-attachments/assets/369e5f78-063e-4581-9857-39654315a9e1" />
+
+---
