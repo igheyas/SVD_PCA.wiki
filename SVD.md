@@ -224,3 +224,19 @@ print(np.round(np.dot(U, np.diag(S)), 2))
 
 ---
 
+<img width="2006" height="944" alt="image" src="https://github.com/user-attachments/assets/e7e74d8b-bace-4b4f-af3c-6eea7bb15b89" />
+<img width="1994" height="420" alt="image" src="https://github.com/user-attachments/assets/e142c271-90d9-4b86-b963-b5d3f61fc19d" />
+
+---
+
+<img width="1952" height="886" alt="image" src="https://github.com/user-attachments/assets/44ef8c9e-6623-4b9e-bd57-843346a2dff9" />
+
+<img width="1864" height="472" alt="image" src="https://github.com/user-attachments/assets/d35a1820-97a0-4e4c-b3f7-07afda252e91" />
+
+<img width="1982" height="354" alt="image" src="https://github.com/user-attachments/assets/636c6c51-18c9-43a8-a1f6-260070f16867" />
+
+<img width="1998" height="724" alt="image" src="https://github.com/user-attachments/assets/850a0308-c748-494d-934a-ceff59b6ff56" />
+
+<img width="1896" height="736" alt="image" src="https://github.com/user-attachments/assets/704ea15d-7f95-4f45-883d-ab748e233b23" />
+
+<img width="2030" height="984" alt="image" src="https://github.com/user-attachments/assets/8feff514-7d8f-450d-a43d-f528fb4f707d" />
